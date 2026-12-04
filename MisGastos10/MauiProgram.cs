@@ -18,7 +18,7 @@ namespace MisGastos10
 #if DEBUG
     		builder.Logging.AddDebug();
 #endif
-
+            builder.Services.AddSingleton<MisGastos.Data.DatabaseService>();
             return builder.Build();
         }
     }
