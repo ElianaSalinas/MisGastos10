@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
+using MisGastos10.View;
 
 namespace MisGastos10
 {
@@ -11,7 +12,7 @@ namespace MisGastos10
 
         protected override Window CreateWindow(IActivationState? activationState)
         {
-            return new Window(new AppShell());
+            return new Window(new SplashPage());
         }
     }
 }

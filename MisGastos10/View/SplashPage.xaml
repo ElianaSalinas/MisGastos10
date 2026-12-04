@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MisGastos10.View.SplashPage"
+             BackgroundColor="White"   
+             Title="Mis Gatos">
+    <Grid>
+        <Image Source="splash_completo.jpeg" Aspect="AspectFit" />
+        <ActivityIndicator IsRunning="True" Color="#16A94B"
+                           VerticalOptions="End" Margin="0,0,0,30" />
+    </Grid>
+</ContentPage>
