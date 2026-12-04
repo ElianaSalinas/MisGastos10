@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using MisGastos10.Repository;
 
 namespace MisGastos10
 {
@@ -18,7 +19,7 @@ namespace MisGastos10
 #if DEBUG
     		builder.Logging.AddDebug();
 #endif
-            builder.Services.AddSingleton<MisGastos.Data.DatabaseService>();
+            builder.Services.AddSingleton<IGastoRepository, GastoRepository>();
             return builder.Build();
         }
     }
