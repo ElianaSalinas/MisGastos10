@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-using MisGatos.Models;
+using MisGastos10.Models;
 using SQLite;
 
 namespace MisGastos10.Data
