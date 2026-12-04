@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using MisGastos10.ViewModel;
 
 namespace MisGastos10
 {
@@ -17,6 +18,8 @@ namespace MisGastos10
 
 #if DEBUG
     		builder.Logging.AddDebug();
+
+                builder.Services.AddTransient<GastosViewModel>();
 #endif
 
             return builder.Build();
